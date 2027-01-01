@@ -1,6 +1,2823 @@
 installer:
 
-	url:				https://raw.githubusercontent.com/Trenttouch/mse-ttversion-update-dist/refs/heads/main/magic-m15-social-mixed-HD.mse-style.mse-installer
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/chs.mse-locale.mse-installer
+	downloadable:		true
+	package:
+		name:				chs.mse-locale
+		version:			2026-03-30
+		installer group:	translations/Simplified Chinese
+		position hint:		10000000
+		short name:			chs.mse-locale
+		full name:			简体中文 (Simplified Chinese)
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/chs.mse-locale.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/en.mse-locale.mse-installer
+	downloadable:		true
+	package:
+		name:				en.mse-locale
+		version:			2020-05-15
+		installer group:	translations/English
+		position hint:		10000000
+		short name:			en.mse-locale
+		full name:			English
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/en.mse-locale.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/herospath-creature.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				herospath-creature.mse-style
+		version:			2014-01-21
+		installer group:	Magic Hero's Path/creature style
+		position hint:		03
+		short name:			Creatures
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/herospath-creature.mse-style.icon.png
+		depends on:
+			package: herospath.mse-game
+			version: 2014-01-21
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-embossedletters.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/herospath-heroes.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				herospath-heroes.mse-style
+		version:			2014-01-20
+		installer group:	Magic Hero's Path/hero style
+		position hint:		01
+		short name:			Heroes
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/herospath-heroes.mse-style.icon.png
+		depends on:
+			package: herospath.mse-game
+			version: 2014-01-20
+		depends on:
+			package: herospath-watermarks.mse-include
+			version: 2013-12-14
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-future-common.mse-include
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/herospath-spell.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				herospath-spell.mse-style
+		version:			2014-01-20
+		installer group:	Magic Hero's Path/spell style
+		position hint:		02
+		short name:			Spells
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/herospath-spell.mse-style.icon.png
+		depends on:
+			package: herospath.mse-game
+			version: 2014-01-20
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/herospath-watermarks.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				herospath-watermarks.mse-include
+		version:			2014-01-09
+		installer group:	Unknown/herospath-watermarks.mse-include
+		position hint:		10000000
+		short name:			herospath-watermarks.mse-include
+		full name:			Magic The Gathering Hero's Path watermarks
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/herospath.mse-game.mse-installer
+	downloadable:		true
+	package:
+		name:				herospath.mse-game
+		version:			2014-03-25
+		installer group:	Magic Hero's Path/game files
+		position hint:		02
+		short name:			Hero's Path
+		full name:			Magic Hero's Path
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/herospath.mse-game.icon.png
+		depends on:
+			package: herospath-watermarks.mse-include
+			version: 2013-12-14
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-all-style.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-all-style.mse-include
+		version:			2024-06-30
+		installer group:	Unknown/magic-all-style.mse-include
+		position hint:		10000000
+		short name:			magic-all-style.mse-include
+		full name:			mtg style setting
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-ark-watermarks.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-ark-watermarks.mse-include
+		version:			2016-03-13
+		installer group:	Unknown/magic-ark-watermarks.mse-include
+		position hint:		10000000
+		short name:			magic-ark-watermarks.mse-include
+		full name:			Magic The Gathering, Arknights textbox watermarks
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-blends.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-blends.mse-include
+		version:			2015-05-23
+		installer group:	Unknown/magic-blends.mse-include
+		position hint:		10000000
+		short name:			magic-blends.mse-include
+		full name:			Magic The Gathering, card blend utilities
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-booster-mini.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-booster-mini.mse-style
+		version:			2021-03-09
+		installer group:	magic/m15 style/normal cards
+		position hint:		999
+		short name:			Booster Pack
+		full name:			Mini Pack
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-booster-mini.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-booster.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-booster.mse-style
+		version:			2021-03-09
+		installer group:	magic/m15 style/normal cards
+		position hint:		999
+		short name:			Booster Pack
+		full name:			Pack
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-booster.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-cockatrice-cs-ech-1.04.mse-export-template.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-cockatrice-cs-ech-1.04.mse-export-template
+		version:			2018-09-29
+		installer group:	magic/Export/cockatrice
+		position hint:		007
+		short name:			Cockatrice
+		full name:			CS/ECH 1.04
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-cockatrice-cs-ech-1.04.mse-export-template.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2009-07-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-cockatrice-updated.mse-export-template.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-cockatrice-updated.mse-export-template
+		version:			2018-09-29
+		installer group:	magic/Export/cockatrice
+		position hint:		007
+		short name:			Cockatrice
+		full name:			Updated Full Exporter
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-cockatrice-updated.mse-export-template.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2009-07-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-deckbox-symbols.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-deckbox-symbols.mse-symbol-font
+		version:			2020-02-07
+		installer group:	magic/Mana symbols/popup style
+		position hint:		020
+		short name:			deckbox style
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-deckbox-symbols.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-deckbox.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-deckbox.mse-style
+		version:			2021-09-06
+		installer group:	magic/symbol display style
+		position hint:		999
+		short name:			Deck Box
+		full name:			Commander Deck
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-deckbox.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2008-06-02
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-default-image.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-default-image.mse-include
+		version:			2007-09-23
+		installer group:	Unknown/magic-default-image.mse-include
+		position hint:		10000000
+		short name:			magic-default-image.mse-include
+		full name:			Magic The Gathering, placeholder images
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-egg-allinone-exporter.mse-export-template.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-egg-allinone-exporter.mse-export-template
+		version:			2025-03-31
+		installer group:	Unknown/magic-egg-allinone-exporter.mse-export-template
+		position hint:		009
+		short name:			MSE Hub Exporter for Chinese card
+		full name:			MSEHub 中文牌导出
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-egg-allinone-exporter.mse-export-template.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-future-common.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-future-common.mse-include
+		version:			2008-05-21
+		installer group:	Unknown/magic-future-common.mse-include
+		position hint:		10000000
+		short name:			magic-future-common.mse-include
+		full name:			Icons/symbols for futureshifted Magic The Gathering templates
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-identity-new.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-identity-new.mse-include
+		version:			2012-02-23
+		installer group:	Unknown/magic-identity-new.mse-include
+		position hint:		10000000
+		short name:			magic-identity-new.mse-include
+		full name:			Magic The Gathering, modern identities
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-jumpstart-front.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-jumpstart-front.mse-style
+		version:			2018-02-22
+		installer group:	magic/m15 style/Emblems
+		position hint:		999
+		short name:			Jumpstart Front Card
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-jumpstart-front.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-lackeybot.mse-export-template.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-lackeybot.mse-export-template
+		version:			2020-04-25
+		installer group:	magic/Export/lackeybot
+		position hint:		003
+		short name:			LackeyBot
+		full name:			LackeyBot Exporter
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-lackeybot.mse-export-template.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2020-04-25
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-lackeyccg.mse-export-template.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-lackeyccg.mse-export-template
+		version:			2014-01-20
+		installer group:	magic/Export/lackeyccg
+		position hint:		003
+		short name:			Lackey
+		full name:			Lackey Exporter
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-lackeyccg.mse-export-template.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2009-07-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-7th-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-7th-HD-test.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		002
+		short name:			HD7th老框特制
+		full name:			HD 7th frame
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-7th-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-adventure.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-adventure.mse-style
+		version:			2015-12-20
+		installer group:	magic/m15 style/split cards
+		position hint:		043
+		short name:			M15 历险
+		full name:			M15 之后的历险
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-adventure.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-aftermath.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-aftermath.mse-style
+		version:			2018-06-01
+		installer group:	magic/m15 style/split cards/fuse
+		position hint:		042
+		short name:			余响牌
+		full name:			阿芒凯余响牌
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-aftermath.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-altered.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-altered.mse-style
+		version:			2020-09-04
+		installer group:	magic/m15 style/normal cards
+		position hint:		010
+		short name:			M15 主牌框
+		full name:			主牌框和一些变体
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-altered.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2020-04-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+		depends on:
+			package: magic-pride.mse-include
+			version: 2021-05-26
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-arknight-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-arknight-HD-test.mse-style
+		version:			2021-02-16
+		installer group:	magic/TT高清模板/diy模板/明日方舟通行证
+		position hint:		002
+		short name:			明日方舟DIY
+		full name:			Arknight DIY frame
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-arknight-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-ark-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-all-white.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-art-lair.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-art-lair.mse-style
+		version:			2021-06-01
+		installer group:	magic/m15 style/normal cards
+		position hint:		099
+		short name:			全画
+		full name:			Secret Lair全画
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-art-lair.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-clear-color.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-clear-color.mse-style
+		version:			2018-02-09
+		installer group:	magic/m15 style/normal cards/Clear
+		position hint:		026
+		short name:			M15 Clear Colors
+		full name:			M15 Clear w/Colors
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-clear-color.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2008-06-24
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-clearartifact.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-clearartifact.mse-style
+		version:			2020-04-25
+		installer group:	magic/m15 style/normal cards/Clear
+		position hint:		003
+		short name:			M15 Clear Artifact
+		full name:			After M15 Clear Artifact
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-clearartifact.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2020-04-25
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-conspiracy.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-conspiracy.mse-style
+		version:			2014-07-15
+		installer group:	magic/m15 style/normal cards/Clear
+		position hint:		67
+		short name:			M15 Conspiracy
+		full name:			After M15 Conspiracy
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-conspiracy.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2008-06-24
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-contraption.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-contraption.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/normal cards/Clear
+		position hint:		901
+		short name:			M15 Contraptions
+		full name:			Unstable Contraptions
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-contraption.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2008-06-24
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-devoid.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-devoid.mse-style
+		version:			2018-02-10
+		installer group:	magic/m15 style/devoid cards
+		position hint:		012
+		short name:			M15 Devoid
+		full name:			Devoid Cards
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-devoid.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-DFC-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-DFC-HD-test.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		001
+		short name:			HD模式双面试制
+		full name:			HD DFC frame
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-DFC-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-doubleface-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-doubleface-HD-test.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		001
+		short name:			HD双面牌试制
+		full name:			HD double face
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-doubleface-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-dungeons-HHD.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-dungeons-HHD.mse-style
+		version:			2021-06-25
+		installer group:	magic/m15 style/normal cards
+		position hint:		002
+		short name:			大尺寸地城
+		full name:			DND 大尺寸地城衍生牌
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-dungeons-HHD.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-dungeons.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-dungeons.mse-style
+		version:			2021-06-25
+		installer group:	magic/m15 style/normal cards
+		position hint:		099
+		short name:			地城
+		full name:			DND 地城衍生牌
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-dungeons.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-emblem-cajun.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-emblem-cajun.mse-style
+		version:			2020-04-25
+		installer group:	magic/m15 style/emblems
+		position hint:		090
+		short name:			Emblems
+		full name:			Cajun style
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-emblem-cajun.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2020-04-25
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2017-05-05
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-expedition.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-expedition.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/normal cards
+		position hint:		900
+		short name:			赞迪卡远探
+		full name:			赞迪卡远探（新旧兼用）
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-expedition.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-extend-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-extend-HD-test.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		001
+		short name:			HD拓展框特制
+		full name:			HD extended art frame
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-extend-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-fulltext-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-fulltext-HD-test.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		002
+		short name:			HD全文字框
+		full name:			HD fulltext
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-fulltext-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-future-clear.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-future-clear.mse-style
+		version:			2018-02-08
+		installer group:	magic/Future/Clear
+		position hint:		074
+		short name:			M15 Future Clear
+		full name:			Futureshifted Clear
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-future-clear.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2008-06-02
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-future-common.mse-include
+			version: 2008-05-21
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-future.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-future-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-future-HD-test.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		002
+		short name:			HD预知未来框
+		full name:			HD future frame
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-future-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2016-03-13
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-future-planeswalker.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-future-planeswalker.mse-style
+		version:			2018-02-08
+		installer group:	magic/Future/planeswalkers
+		position hint:		074
+		short name:			M15 Futurewalk
+		full name:			Future Planeswalkers
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-future-planeswalker.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2008-06-02
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-future-common.mse-include
+			version: 2008-05-21
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-future.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-m15-future.mse-style
+			version: 2014-02-22
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-future.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-future.mse-style
+		version:			2018-06-01
+		installer group:	magic/Future/Normal cards
+		position hint:		073
+		short name:			M15 Future
+		full name:			Futureshift
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-future.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2008-06-02
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-future-common.mse-include
+			version: 2008-05-21
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-future.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-godzilla-planeswalker.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-godzilla-planeswalker.mse-style
+		version:			2020-06-08
+		installer group:	magic/m15 style/planeswalkers
+		position hint:		018
+		short name:			哥斯拉假名鹏洛客
+		full name:			哥斯拉假名鹏洛客框
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-godzilla-planeswalker.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2020-04-25
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-godzilla.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-godzilla.mse-style
+		version:			2020-05-11
+		installer group:	magic/m15 style/normal cards
+		position hint:		018
+		short name:			M15哥斯拉假名
+		full name:			依克黎哥斯拉假名卡
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-godzilla.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2020-04-25
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-invention.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-invention.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		095
+		short name:			卡拉德许发明
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-invention.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-invocation.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-invocation.mse-style
+		version:			2018-01-10
+		installer group:	magic/m15 style/amonkhet/invocations
+		position hint:		092
+		short name:			Invocation
+		full name:			Amonkhet Invocations
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-invocation.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2015-04-08
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small-invocation.mse-symbol-font
+			version: 2017-03-31
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-lea-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-lea-HD-test.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		002
+		short name:			HD Alpha老框特制
+		full name:			HD LEA frame
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-lea-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small-abu.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small-abu-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-m20token-HD.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-m20token-HD.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		001
+		short name:			HDm20衍生物
+		full name:			HD m20 token
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-m20token-HD.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mainframe-dfc.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-mainframe-dfc.mse-style
+		version:			2020-09-04
+		installer group:	magic/m15 style/double-faced cards
+		position hint:		060
+		short name:			翻面和模式双面牌模板
+		full name:			M15 双面牌
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mainframe-dfc.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2017-05-05
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-pride.mse-include
+			version: 2021-05-26
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mainframe-planes-mini.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-mainframe-planes-mini.mse-style
+		version:			2018-06-02
+		installer group:	Magic Planes/normal style
+		position hint:		090
+		short name:			Planechase
+		full name:			Mini Mainframe
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mainframe-planes-mini.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2018-06-01
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2009-08-10
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mainframe-planes.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-mainframe-planes.mse-style
+		version:			2018-06-01
+		installer group:	Magic Planes/normal style
+		position hint:		090
+		short name:			Planechase
+		full name:			Mainframe Update
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mainframe-planes.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2018-06-01
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2009-08-10
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mainframe-planeswalker-HD.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-mainframe-planeswalker-HD.mse-style
+		version:			2020-03-19
+		installer group:	magic/m15 style/planeswalkers
+		position hint:		001
+		short name:			HD鹏洛客
+		full name:			HD planeswalker
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mainframe-planeswalker-HD.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2017-05-05
+		depends on:
+			package: magic-pride.mse-include
+			version: 2021-05-26
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mainframe-planeswalker.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-mainframe-planeswalker.mse-style
+		version:			2020-03-19
+		installer group:	magic/m15 style/planeswalkers
+		position hint:		003
+		short name:			鹏洛客
+		full name:			M15 鹏洛客
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mainframe-planeswalker.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2017-05-05
+		depends on:
+			package: magic-pride.mse-include
+			version: 2021-05-26
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mainframe-tokens.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-mainframe-tokens.mse-style
+		version:			2020-05-10
+		installer group:	magic/m15 style/tokens
+		position hint:		004
+		short name:			主框衍生物
+		full name:			衍生物
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mainframe-tokens.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mined-planeshifted.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-mined-planeshifted.mse-style
+		version:			2018-03-09
+		installer group:	magic/m15 style/normal cards/Planeshifted
+		position hint:		057
+		short name:			M15 Mineshift
+		full name:			Planeshift w/mined mana
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mined-planeshifted.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mined.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-mined.mse-style
+		version:			2018-03-09
+		installer group:	magic/m15 style/normal cards
+		position hint:		057
+		short name:			M15 Mined
+		full name:			M15 w/Mined Mana
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-mined.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-normal-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-normal-HD-test.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		000
+		short name:			HD基础框特制
+		full name:			HD normal frame
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-normal-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-oilslick-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-oilslick-HD-test.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		001
+		short name:			HD油闪
+		full name:			HD oilslick frame
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-oilslick-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2016-03-13
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-oilslick.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-outlaws-planeswalker.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-outlaws-planeswalker.mse-style
+		version:			2018-03-24
+		installer group:	magic/m15 style/normal cards
+		position hint:		096
+		short name:			M15 Outlaws
+		full name:			Planeswalkers
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-outlaws-planeswalker.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-outlaws-tokens.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-outlaws-tokens.mse-style
+		version:			2018-03-24
+		installer group:	magic/m15 style/normal cards
+		position hint:		096
+		short name:			M15 Outlaws
+		full name:			Tokens
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-outlaws-tokens.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-outlaws.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-outlaws.mse-style
+		version:			2018-03-24
+		installer group:	magic/m15 style/normal cards
+		position hint:		095
+		short name:			M15 Outlaws
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-outlaws.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-paradox.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-paradox.mse-style
+		version:			2018-02-09
+		installer group:	magic/m15 style/normal cards
+		position hint:		020
+		short name:			M15 Paradox style
+		full name:			Mainframe Compatible
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-paradox.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-planeshifted.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-planeshifted.mse-style
+		version:			2020-04-25
+		installer group:	magic/m15 style/normal cards/Planeshifted
+		position hint:		070
+		short name:			M15 Planeshifted
+		full name:			After M15 Planeshifted
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-planeshifted.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2020-04-25
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-planeswalker-pokemon.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-planeswalker-pokemon.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/planeswalkers
+		position hint:		052
+		short name:			M15 PokeWalkers
+		full name:			M15 Planeswalkers
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-planeswalker-pokemon.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-playtest-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-playtest-HD-test.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		002
+		short name:			HD测试牌试制
+		full name:			HD playtest
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-playtest-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-pokemon.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-pokemon.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/normal cards
+		position hint:		052
+		short name:			M15 Pokemon
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-pokemon.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-promo-dka-miracle.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-promo-dka-miracle.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/promotional/dark ascension
+		position hint:		014
+		short name:			Promotional
+		full name:			Miracle Promo
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-promo-dka-miracle.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-promo-dka-nyx.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-promo-dka-nyx.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/promotional/dark ascension
+		position hint:		014
+		short name:			Promotional
+		full name:			Nyx Promo
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-promo-dka-nyx.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-promo-dka.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-promo-dka.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/promotional/dark ascension
+		position hint:		014
+		short name:			Promotional
+		full name:			After M15 (Dark Ascension Style)
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-promo-dka.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-saga-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-saga-HD-test.mse-style
+		version:			2020-05-10
+		installer group:	magic/m15 style/sagas
+		position hint:		001
+		short name:			HD传纪和职业特制
+		full name:			HD saga&class frame
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-saga-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-saga.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-saga.mse-style
+		version:			2020-05-10
+		installer group:	magic/m15 style/sagas
+		position hint:		010
+		short name:			M15 传纪
+		full name:			传纪和职业
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-saga.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-scroll-demon-planeswalker.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-scroll-demon-planeswalker.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/normal cards
+		position hint:		080
+		short name:			M15 Scroll
+		full name:			DemonWalker
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-scroll-demon-planeswalker.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2015-12-13
+		depends on:
+			package: magic-mana-scroll-demon.mse-symbol-font
+			version: 2015-12-13
+		depends on:
+			package: magic-mana-null.mse-symbol-font
+			version: 2017-05-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-scroll-demon.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-scroll-demon.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/normal cards
+		position hint:		080
+		short name:			M15 Scroll
+		full name:			Demon
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-scroll-demon.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2015-12-13
+		depends on:
+			package: magic-mana-scroll-demon.mse-symbol-font
+			version: 2015-12-13
+		depends on:
+			package: magic-mana-null.mse-symbol-font
+			version: 2017-05-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-scroll.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-scroll.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/normal cards
+		position hint:		080
+		short name:			M15 Scroll
+		full name:			M15 Scrolls
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-scroll.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2015-12-13
+		depends on:
+			package: magic-mana-scroll.mse-symbol-font
+			version: 2015-12-13
+		depends on:
+			package: magic-mana-null.mse-symbol-font
+			version: 2017-05-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-dungeon-module.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-dungeon-module.mse-style
+		version:			2021-02-16
+		installer group:	magic/new style/normal cards
+		position hint:		095
+		short name:			Showcase
+		full name:			Dungeon Module
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-dungeon-module.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-etched-foil.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-etched-foil.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		095
+		short name:			蚀刻闪
+		full name:			指挥官蚀刻框
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-etched-foil.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-golden.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-golden.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		095
+		short name:			黄金年代框
+		full name:			新卡佩纳黄金年代框
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-golden.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-HD-test.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		001
+		short name:			HD无边框特制
+		full name:			HD borderless frame
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2016-03-13
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-kaldheim-dfc.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-kaldheim-dfc.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		095
+		short name:			维京模式双面异画
+		full name:			凯德海姆维京异画
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-kaldheim-dfc.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-kaldheim.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-kaldheim.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		095
+		short name:			维京异画
+		full name:			凯德海姆维京异画
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-kaldheim.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-mixed-HD.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-mixed-HD.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		001
+		short name:			showcase集合
+		full name:			showcase mix
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-mixed-HD.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-pixel.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-monster-manual.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-monster-manual.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		095
+		short name:			DND怪物手册
+		full name:			DND怪物手册模板
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-monster-manual.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-neon.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-neon.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		080
+		short name:			霓虹框
+		full name:			神河霓虹框
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-neon.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-ninja.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-ninja.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		095
+		short name:			忍者框
+		full name:			神河忍者框
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-ninja.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-praetor.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-praetor.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		095
+		short name:			魔判官
+		full name:			新魔判官异画框
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-praetor.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-samurai.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-samurai.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		095
+		short name:			武士框
+		full name:			神河武士框
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-samurai.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-strixhaven-jp-HD.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-strixhaven-jp-HD.mse-style
+		version:			2021-06-01
+		installer group:	magic/m15 style/normal cards
+		position hint:		001
+		short name:			日文秘典牌HD
+		full name:			丝翠海文日文秘典HD
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-strixhaven-jp-HD.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-strixhaven-jp.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-strixhaven-jp.mse-style
+		version:			2021-06-01
+		installer group:	magic/m15 style/normal cards
+		position hint:		095
+		short name:			日文秘典牌
+		full name:			丝翠海文日文秘典
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-strixhaven-jp.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-strixhaven.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-strixhaven.mse-style
+		version:			2021-06-01
+		installer group:	magic/m15 style/normal cards
+		position hint:		095
+		short name:			秘典框
+		full name:			丝翠海文秘典牌
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-strixhaven.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-zendikar.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-zendikar.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		095
+		short name:			赞迪卡异画框
+		full name:			赞迪卡再起异画框
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-showcase-zendikar.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-sketch.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-sketch.mse-style
+		version:			2021-07-01
+		installer group:	magic/m15 style/normal cards
+		position hint:		090
+		short name:			草稿框
+		full name:			摩登新篇2草稿框
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-sketch.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-snow.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-snow.mse-style
+		version:			2020-04-25
+		installer group:	magic/m15 style/normal cards
+		position hint:		020
+		short name:			M15 Snow style
+		full name:			Snow After M15
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-snow.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2020-04-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-social-mixed-HD.mse-style.mse-installer
 	downloadable:		true
 	package:
 		name:				magic-m15-social-mixed-HD.mse-style
@@ -9,7 +2826,7 @@ installer:
 		position hint:		001
 		short name:			社交媒体集合
 		full name:			Social Media Mix · X / B站 / Instagram
-		icon url:			https://raw.githubusercontent.com/Trenttouch/mse-ttversion-update-dist/refs/heads/main/magic-m15-social-mixed-HD.mse-style.icon.png
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-social-mixed-HD.mse-style.icon.png
 		depends on:
 			package: magic.mse-game
 			version: 2014-06-25
@@ -37,29 +2854,903 @@ installer:
 
 installer:
 
-	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/chs.mse-locale.mse-installer
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-spellbook.mse-style.mse-installer
 	downloadable:		true
 	package:
-		name:				chs.mse-locale
-		version:			2026-03-30
-		installer group:	translations/Simplified Chinese
-		position hint:		10000000
-		short name:			chs.mse-locale
-		full name:			简体中文 (Simplified Chinese)
-		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/chs.mse-locale.icon.png
+		name:				magic-m15-spellbook.mse-style
+		version:			2018-05-03
+		installer group:	magic/m15 style/normal cards
+		position hint:		018
+		short name:			M15 Spellbook
+		full name:			w/Flavor Bar
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-spellbook.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-small-spellbook.mse-symbol-font
+			version: 2018-05-07
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
 
 installer:
 
-	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/en.mse-locale.mse-installer
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-split-fusable-HD.mse-style.mse-installer
 	downloadable:		true
 	package:
-		name:				en.mse-locale
-		version:			2020-05-15
-		installer group:	translations/English
+		name:				magic-m15-split-fusable-HD.mse-style
+		version:			2018-06-01
+		installer group:	magic/m15 style/split cards/fuse
+		position hint:		002
+		short name:			连体牌HD模板
+		full name:			融咒，连体牌HD模板
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-split-fusable-HD.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-split-fusable.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-split-fusable.mse-style
+		version:			2018-06-01
+		installer group:	magic/m15 style/split cards/fuse
+		position hint:		040
+		short name:			双咒语模板
+		full name:			融咒，双咒语模板
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-split-fusable.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-station-HD-test.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-station-HD-test.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		001
+		short name:			HD太空船测试
+		full name:			HD Spacecraft test
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-station-HD-test.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-tall-tokens.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-tall-tokens.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/tokens
+		position hint:		051
+		short name:			Tall Tokens
+		full name:			Tokens w/Taller Textboxes
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-tall-tokens.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-textless-land.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-textless-land.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/normal cards
+		position hint:		900
+		short name:			大画地
+		full name:			赞迪卡，依尼翠大画地
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-textless-land.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-textless.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-textless.mse-style
+		version:			2015-02-08
+		installer group:	magic/m15 style/promotional/dark ascension
+		position hint:		024
+		short name:			Textless
+		full name:			M15 Textless
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-textless.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-token-copy.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-token-copy.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/tokens
+		position hint:		051
+		short name:			Token Copies
+		full name:			Tokens w/Mana Costs
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-token-copy.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-token-legendary.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-token-legendary.mse-style
+		version:			2018-04-28
+		installer group:	magic/m15 style/tokens
+		position hint:		003
+		short name:			M15 Tokens
+		full name:			Legendary
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-token-legendary.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-token.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-token.mse-style
+		version:			2015-12-20
+		installer group:	magic/m15 style/tokens
+		position hint:		003
+		short name:			M15 Tokens
+		full name:			After M15
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-token.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-treasure-maps.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-treasure-maps.mse-style
+		version:			2018-03-06
+		installer group:	magic/m15/expedition
+		position hint:		094
+		short name:			M15 Maps
+		full name:			M15 Treasure Maps
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-treasure-maps.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-future-common.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-tri-leveler.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-tri-leveler.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/leveler cards
+		position hint:		031
+		short name:			M15 TriLeveler
+		full name:			With Mana Levels
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-tri-leveler.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-unstable-basics.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-unstable-basics.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/normal cards
+		position hint:		900
+		short name:			机飞3基本地
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-unstable-basics.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-vanguard.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-vanguard.mse-style
+		version:			2020-03-20
+		installer group:	magic/m15 style/promotional/dark ascension
+		position hint:		089
+		short name:			Vanguard
+		full name:			New Vanguards
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-vanguard.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-vehicles.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-vehicles.mse-style
+		version:			2018-02-08
+		installer group:	magic/m15 style/normal cards
+		position hint:		002
+		short name:			M15 vehicle style
+		full name:			After M15 Vehicles
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-vehicles.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-wanted-HD.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-wanted-HD.mse-style
+		version:			2021-02-16
+		installer group:	magic/m15 style/normal cards
+		position hint:		001
+		short name:			OTJ通缉框
+		full name:			OTJ Wanted
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-m15-wanted-HD.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mainframe-extras.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mainframe-extras.mse-include
+		version:			2018-01-01
+		installer group:	Unknown/magic-mainframe-extras.mse-include
 		position hint:		10000000
-		short name:			en.mse-locale
-		full name:			English
-		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/en.mse-locale.icon.png
+		short name:			magic-mainframe-extras.mse-include
+		full name:			Magic The Gathering, Mainframe Extras
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-all-white.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-all-white.mse-symbol-font
+		version:			2021-06-01
+		installer group:	magic/Mana symbols/normal style with extra colors/M15
+		position hint:		202
+		short name:			M15 All White Mana
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-all-white.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-future.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-future.mse-symbol-font
+		version:			2015-12-13
+		installer group:	magic/Mana symbols/Future Sight style
+		position hint:		005
+		short name:			Future Sight style
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-future.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-large.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-large.mse-symbol-font
+		version:			2020-02-07
+		installer group:	magic/Mana symbols/popup style
+		position hint:		002
+		short name:			popup style
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-large.mse-symbol-font.icon.png
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-lcars.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-lcars.mse-symbol-font
+		version:			2021-06-01
+		installer group:	magic/Mana symbols/normal style with extra colors/M15
+		position hint:		202
+		short name:			M15 Lcars Mana
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-lcars.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-null.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-null.mse-symbol-font
+		version:			2017-05-30
+		installer group:	magic/Mana symbols/null
+		position hint:		001
+		short name:			Null Mana symbols
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-null.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-oilslick.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-oilslick.mse-symbol-font
+		version:			2020-02-07
+		installer group:	magic/Mana symbols/normal style with extra colors/M15
+		position hint:		201
+		short name:			M15 normal
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-oilslick.mse-symbol-font.icon.png
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-pixel.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-pixel.mse-symbol-font
+		version:			2024-01-25
+		installer group:	Unknown/magic-mana-pixel.mse-symbol-font
+		position hint:		205
+		short name:			TMNT Pixel Mana
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-pixel.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-scroll-demon.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-scroll-demon.mse-symbol-font
+		version:			2015-12-13
+		installer group:	magic/Mana symbols/normal style
+		position hint:		010
+		short name:			scroll
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-scroll-demon.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-scroll.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-scroll.mse-symbol-font
+		version:			2015-12-13
+		installer group:	magic/Mana symbols/normal style
+		position hint:		001
+		short name:			scroll
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-scroll.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small-abu-small.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-small-abu-small.mse-symbol-font
+		version:			2015-12-13
+		installer group:	magic/Mana symbols/abu style
+		position hint:		033
+		short name:			abu-small
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small-abu-small.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small-abu.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-small-abu.mse-symbol-font
+		version:			2015-12-13
+		installer group:	magic/Mana symbols/abu style
+		position hint:		033
+		short name:			abu
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small-abu.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small-invocation.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-small-invocation.mse-symbol-font
+		version:			2017-03-31
+		installer group:	magic/Mana symbols/normal style with extra colors/M15
+		position hint:		201
+		short name:			M15 Invocation Mana
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small-invocation.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small-spellbook.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-small-spellbook.mse-symbol-font
+		version:			2018-05-07
+		installer group:	magic/Mana symbols/normal style with extra colors/M15
+		position hint:		202
+		short name:			M15 Spellbook Mana
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small-spellbook.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small-strixhaven-jp.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-small-strixhaven-jp.mse-symbol-font
+		version:			2021-06-01
+		installer group:	magic/Mana symbols/normal style with extra colors/M15
+		position hint:		202
+		short name:			M15 JP Mystical Archive Mana
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small-strixhaven-jp.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small-strixhaven.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-small-strixhaven.mse-symbol-font
+		version:			2021-06-01
+		installer group:	magic/Mana symbols/normal style with extra colors/M15
+		position hint:		202
+		short name:			M15 Mystical Archive Mana
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small-strixhaven.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-small.mse-symbol-font
+		version:			2020-02-07
+		installer group:	magic/Mana symbols/normal style with extra colors/M15
+		position hint:		201
+		short name:			M15 normal
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-small.mse-symbol-font.icon.png
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2018-01-01
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-thunder-junction-breaking-news.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-thunder-junction-breaking-news.mse-symbol-font
+		version:			2024-01-25
+		installer group:	Unknown/magic-mana-thunder-junction-breaking-news.mse-symbol-font
+		position hint:		205
+		short name:			Thunder Junction Breaking News Showcase
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-thunder-junction-breaking-news.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-thunder-junction-wanted-poster.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-thunder-junction-wanted-poster.mse-symbol-font
+		version:			2024-01-25
+		installer group:	Unknown/magic-mana-thunder-junction-wanted-poster.mse-symbol-font
+		position hint:		205
+		short name:			Thunder Junction Wanted Showcase
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-mana-thunder-junction-wanted-poster.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-namecheck.mse-export-template.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-namecheck.mse-export-template
+		version:			2018-01-11
+		installer group:	magic/Export/Name Check
+		position hint:		009
+		short name:			Name Check
+		full name:			Name Check Exporter
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-namecheck.mse-export-template.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2008-08-08
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-old-abu-split.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-old-abu-split.mse-style
+		version:			2015-06-03
+		installer group:	magic/old style/split cards
+		position hint:		023
+		short name:			Abu Splits
+		full name:			Magic Abu Split Cards
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-old-abu-split.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2008-06-02
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-12-29
+		depends on:
+			package: magic-mana-small-abu.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-old-split.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-old-split.mse-style
+		version:			2018-02-22
+		installer group:	magic/old style/split cards
+		position hint:		340
+		short name:			Old Splits
+		full name:			Magic Old Split Cards
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-old-split.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2008-06-02
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-12-29
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-onlynameexport.mse-export-template.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-onlynameexport.mse-export-template
+		version:			2018-06-24
+		installer group:	magic/Export/onlynameexport
+		position hint:		006
+		short name:			onlyname
+		full name:			onlyname Export 1.4
+		depends on:
+			package: magic.mse-game
+			version: 2020-04-01
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-overlay-fracture.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-overlay-fracture.mse-include
+		version:			2008-08-31
+		installer group:	magic/overlays/foil/normal
+		position hint:		001
+		short name:			fracture foil
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-overlay-fracture.mse-include.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-overlay-galaxy.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-overlay-galaxy.mse-include
+		version:			2008-08-31
+		installer group:	magic/overlays/foil/normal
+		position hint:		001
+		short name:			galaxy foil
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-overlay-galaxy.mse-include.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-overlay-new.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-overlay-new.mse-include
+		version:			2008-08-31
+		installer group:	magic/overlays/foil/normal
+		position hint:		001
+		short name:			normal foil
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-overlay-new.mse-include.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-overlay-sbwsz.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-overlay-sbwsz.mse-include
+		version:			2008-08-31
+		installer group:	magic/overlays/foil/sbwsz
+		position hint:		001
+		short name:			sbwsz
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-overlay-sbwsz.mse-include.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-overlay-singularity.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-overlay-singularity.mse-include
+		version:			2008-08-31
+		installer group:	magic/overlays/foil/normal
+		position hint:		001
+		short name:			singularity foil
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-overlay-singularity.mse-include.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-planesculptors.mse-export-template.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-planesculptors.mse-export-template
+		version:			2018-06-24
+		installer group:	magic/Export/planesculptors
+		position hint:		006
+		short name:			PlaneSculptors
+		full name:			PlaneSculptors Export 1.4
+		depends on:
+			package: magic.mse-game
+			version: 2020-04-01
 
 installer:
 
@@ -72,6 +3763,212 @@ installer:
 		position hint:		10000000
 		short name:			magic-pride.mse-include
 		full name:			Magic The Gathering, pride flags
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-rarity.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-rarity.mse-include
+		version:			2013-08-21
+		installer group:	Unknown/magic-rarity.mse-include
+		position hint:		10000000
+		short name:			magic-rarity.mse-include
+		full name:			Magic The Gathering, Rarity Symbols
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-symbol-display.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-symbol-display.mse-style
+		version:			2020-06-01
+		installer group:	magic/symbol display style
+		position hint:		999
+		short name:			Rarity Symbol
+		full name:			Rarity Symbol Display
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-symbol-display.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2008-06-02
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-symbol-extractor.mse-export-template.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-symbol-extractor.mse-export-template
+		version:			2018-01-11
+		installer group:	magic/Export/Name Check
+		position hint:		009
+		short name:			Symbol Printer
+		full name:			Data Collection
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-symbol-extractor.mse-export-template.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2008-08-08
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-watermarks.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-watermarks.mse-include
+		version:			2016-03-13
+		installer group:	Unknown/magic-watermarks.mse-include
+		position hint:		10000000
+		short name:			magic-watermarks.mse-include
+		full name:			Magic The Gathering, textbox watermarks
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-windy-ultima.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-windy-ultima.mse-style
+		version:			2018-02-09
+		installer group:	magic/windy
+		position hint:		021
+		short name:			Windy Ultima
+		full name:			Ultima Spells
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-windy-ultima.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-identity-new.mse-include
+			version: 2012-01-22
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic.mse-game.mse-installer
+	downloadable:		true
+	package:
+		name:				magic.mse-game
+		version:			2020-04-25
+		installer group:	magic/game files
+		position hint:		01
+		short name:			Magic
+		full name:			Magic the Gathering
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic.mse-game.icon.png
+		depends on:
+			package: magic-blends.mse-include
+			version: 2014-06-25
+		depends on:
+			package: magic-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-ark-watermarks.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/mood-swings-1ed.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				mood-swings-1ed.mse-style
+		version:			2026-12-15
+		installer group:	Mood Swings/First Edition
+		position hint:		01
+		short name:			First Edition
+		full name:			Mood Swings First Edition
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/mood-swings-1ed.mse-style.icon.png
+		depends on:
+			package: mood-swings.mse-game
+			version: 2026-12-14
+		depends on:
+			package: mood-swings-dice.mse-symbol-font
+			version: 2026-12-14
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/mood-swings-dice.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				mood-swings-dice.mse-symbol-font
+		version:			2026-12-14
+		installer group:	Mood Swings/Dice
+		position hint:		10000000
+		short name:			Mood Swings Dice
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/mood-swings-dice.mse-symbol-font.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/mood-swings.mse-game.mse-installer
+	downloadable:		true
+	package:
+		name:				mood-swings.mse-game
+		version:			2026-12-14
+		installer group:	Mood Swings
+		position hint:		20
+		short name:			Mood Swings
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/mood-swings.mse-game.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/planechase-mainframe.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				planechase-mainframe.mse-style
+		version:			2018-06-02
+		installer group:	Magic Planes/normal style
+		position hint:		01
+		short name:			Planechase
+		full name:			Mainframe Update
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/planechase-mainframe.mse-style.icon.png
+		depends on:
+			package: planechase.mse-game
+			version: 2009-08-11
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2009-08-10
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/planechase-mini.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				planechase-mini.mse-style
+		version:			2018-06-02
+		installer group:	Magic Planes/normal style
+		position hint:		02
+		short name:			Planechase
+		full name:			Mini Cards
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/planechase-mini.mse-style.icon.png
+		depends on:
+			package: planechase.mse-game
+			version: 2009-08-11
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2009-08-10
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/planechase.mse-game.mse-installer
+	downloadable:		true
+	package:
+		name:				planechase.mse-game
+		version:			2014-03-25
+		installer group:	Magic Planes/game files
+		position hint:		02
+		short name:			Planes
+		full name:			Magic Plane Cards
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/planechase.mse-game.icon.png
 
 installer:
 
