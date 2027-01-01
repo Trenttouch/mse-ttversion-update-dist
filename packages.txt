@@ -508,7 +508,7 @@ installer:
 	downloadable:		true
 	package:
 		name:				magic-m15-arknight-HD-test.mse-style
-		version:			2021-02-16
+		version:			2027-01-01
 		installer group:	magic/TT高清模板/diy模板/明日方舟通行证
 		position hint:		002
 		short name:			明日方舟DIY
