@@ -3857,7 +3857,7 @@ installer:
 	downloadable:		true
 	package:
 		name:				magic.mse-game
-		version:			2020-04-25
+		version:			2027-01-01
 		installer group:	magic/game files
 		position hint:		01
 		short name:			Magic
