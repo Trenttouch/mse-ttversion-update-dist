@@ -1,0 +1,87 @@
+installer:
+
+	url:				https://raw.githubusercontent.com/Trenttouch/mse-ttversion-update-dist/refs/heads/main/magic-m15-social-mixed-HD.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-social-mixed-HD.mse-style
+		version:			2027-01-01
+		installer group:	magic/TT高清模板/diy模板/社交媒体模板
+		position hint:		001
+		short name:			社交媒体集合
+		full name:			Social Media Mix · X / B站 / Instagram
+		icon url:			https://raw.githubusercontent.com/Trenttouch/mse-ttversion-update-dist/refs/heads/main/magic-m15-social-mixed-HD.mse-style.icon.png
+		depends on:
+			package: magic.mse-game
+			version: 2014-06-25
+		depends on:
+			package: magic-default-image.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-large.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mana-small.mse-symbol-font
+			version: 2007-09-23
+		depends on:
+			package: magic-mainframe-extras.mse-include
+			version: 2007-09-23
+		depends on:
+			package: magic-rarity.mse-include
+			version: 2013-08-21
+		depends on:
+			package: magic-all-style.mse-include
+			version: 2024-06-30
+		depends on:
+			package: magic-mana-small-strixhaven.mse-symbol-font
+			version: 2021-06-01
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/chs.mse-locale.mse-installer
+	downloadable:		true
+	package:
+		name:				chs.mse-locale
+		version:			2026-03-30
+		installer group:	translations/Simplified Chinese
+		position hint:		10000000
+		short name:			chs.mse-locale
+		full name:			简体中文 (Simplified Chinese)
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/chs.mse-locale.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/en.mse-locale.mse-installer
+	downloadable:		true
+	package:
+		name:				en.mse-locale
+		version:			2020-05-15
+		installer group:	translations/English
+		position hint:		10000000
+		short name:			en.mse-locale
+		full name:			English
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/en.mse-locale.icon.png
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/magic-pride.mse-include.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-pride.mse-include
+		version:			2021-05-26
+		installer group:	Unknown/magic-pride.mse-include
+		position hint:		10000000
+		short name:			magic-pride.mse-include
+		full name:			Magic The Gathering, pride flags
+
+installer:
+
+	url:				https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/ru.mse-locale.mse-installer
+	downloadable:		true
+	package:
+		name:				ru.mse-locale
+		version:			2020-01-18
+		installer group:	translations/Russian
+		position hint:		10000000
+		short name:			ru.mse-locale
+		full name:			Russian
+		icon url:			https://github.com/Trenttouch/mse-ttversion-update-dist/releases/download/packs/ru.mse-locale.icon.png
